@@ -1,0 +1,12 @@
+{
+    "organization": {
+    	"name": "Default"
+    },
+    "project": {
+    	"name": "Default Project",
+        "scm_branch": "main"
+    },
+    "job_template": {
+    	"name": "My_Default_Default Project test"
+    }
+}

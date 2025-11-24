@@ -96,9 +96,9 @@ openshift/load-policies: ## Load all policies onto the deployed OPA server
 		if curl -s -w "%{http_code}" -X PUT "http://$$OPA_URL/v1/policies/$$policy_name" \
 			-H "Content-Type: text/plain" \
 			--data-binary @$$policy | grep -q "200"; then \
-			echo " ✓ Successfully loaded policy"; \
+			echo -e " \033[38;5;34m✓\033[0m Successfully loaded policy"; \
 		else \
-			echo " ✗ Failed to load policy"; \
+			echo -e " \033[38;5;9m✗\033[0m Failed to load policy"; \
 		fi; \
 	done
 

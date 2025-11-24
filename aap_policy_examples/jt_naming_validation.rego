@@ -23,6 +23,6 @@ jt_naming_validation := result if {
 
     result := {
         "allowed": false,
-        "violations": [sprintf("Job template naming for '%v' does not comply with standards", [jt_name])]
+        "violations": [sprintf("Job template naming for '%v' does not comply with standards: '<org_name>_<project_name> Job Template Name'.", [jt_name])]
     }
 }
